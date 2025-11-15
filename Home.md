@@ -48,8 +48,8 @@ Windows, Linux, macOS (Python 3.10+)
 
 ```bash
 # 저장소 클론
-git clone https://github.com/APTOL-7176/Dos.git
-cd Dos
+git clone https://github.com/APTOL-7177/Dawn-of-Stellar.git
+cd Dawn-of-Stellar
 
 # 의존성 설치
 pip install -r requirements.txt
@@ -191,7 +191,7 @@ BRV 공격 → BRV 축적 → HP 공격 → 실제 데미지
 - **버전**: 5.0.0
 - **개발 언어**: Python 3.10+
 - **게임 엔진**: TCOD (libtcod)
-- **저장소**: https://github.com/APTOL-7176/Dos
+- **저장소**: https://github.com/APTOL-7177/Dawn-of-Stellar
 
 ### 라이선스
 
@@ -200,16 +200,16 @@ MIT License
 ### 기여
 
 버그 리포트, 기능 제안, 코드 기여 모두 환영합니다!
-- GitHub Issues: https://github.com/APTOL-7176/Dos/issues
-- Pull Requests: https://github.com/APTOL-7176/Dos/pulls
+- GitHub Issues: https://github.com/APTOL-7177/Dawn-of-Stellar/issues
+- Pull Requests: https://github.com/APTOL-7177/Dawn-of-Stellar/pulls
 
 ---
 
 ## 🔗 관련 링크
 
-- [GitHub 저장소](https://github.com/APTOL-7176/Dos)
-- [버그 리포트](https://github.com/APTOL-7176/Dos/issues)
-- [개발 로드맵](https://github.com/APTOL-7176/Dos/projects)
+- [GitHub 저장소](https://github.com/APTOL-7177/Dawn-of-Stellar)
+- [버그 리포트](https://github.com/APTOL-7177/Dawn-of-Stellar/issues)
+- [개발 로드맵](https://github.com/APTOL-7177/Dawn-of-Stellar/projects)
 
 ---
 
