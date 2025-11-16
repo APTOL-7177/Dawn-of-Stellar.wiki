@@ -1,216 +1,280 @@
-# Dawn of Stellar (별빛의 여명) - 공식 위키
+# Dawn of Stellar (별빛의 여명) - 공식 Wiki
 
-> Final Fantasy 스타일의 ATB + BRV 전투 시스템을 가진 로그라이크 RPG
+<div align="center">
 
-![Version](https://img.shields.io/badge/version-5.0.0-blue)
-![Python](https://img.shields.io/badge/python-3.10%2B-green)
-![License](https://img.shields.io/badge/license-MIT-yellow)
+![Dawn of Stellar Banner](https://img.shields.io/badge/Dawn%20of%20Stellar-5.0.0-blue?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10+-green?style=for-the-badge&logo=python)
+![Genre](https://img.shields.io/badge/Genre-Roguelike%20RPG-red?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
----
+**Final Fantasy 스타일의 ATB + BRV 전투 시스템을 가진 로그라이크 RPG**
 
-## 📖 목차
+[시작하기](Getting-Started.md) | [전투 시스템](../combat-system.md) | [직업 가이드](Character-Classes-Complete-Guide.md) | [GitHub](https://github.com/APTOL-7176/Dos)
 
-1. [게임 소개](#게임-소개)
-2. [빠른 시작](#빠른-시작)
-3. [핵심 시스템](#핵심-시스템)
-4. [위키 목록](#위키-목록)
-5. [개발팀](#개발팀)
+</div>
 
 ---
 
-## 🎮 게임 소개
+## 🌟 게임 소개
 
-**Dawn of Stellar**는 Final Fantasy의 ATB 전투 시스템과 Dissidia의 BRV 시스템을 결합한 독창적인 로그라이크 RPG입니다.
+**Dawn of Stellar**는 Final Fantasy의 ATB(Active Time Battle) 시스템과 Dissidia의 BRV(Brave) 시스템을 독창적으로 결합한 로그라이크 RPG입니다. 매번 새롭게 생성되는 던전에서 33개의 독특한 직업, 195개 이상의 스킬, 그리고 전략적인 전투를 경험하세요!
 
-### 핵심 특징
+### ✨ 핵심 특징
 
-- **33개의 고유한 직업** - 각각 독자적인 기믹 시스템 보유
-- **ATB + BRV 전투** - 실시간 액션과 전략의 완벽한 조화
-- **195개 이상의 스킬** - 다채로운 전투 경험
-- **절차적 던전 생성** - 매번 다른 도전
-- **메타 진행 시스템** - 별조각으로 새로운 직업 해금
-- **요리 & 제작 시스템** - Don't Starve 스타일의 서바이벌 요소
-- **Final Fantasy VII OST** - 오리지널 BGM과 효과음
-
-### 장르
-
-로그라이크 RPG + JRPG 퓨전
-
-### 플랫폼
-
-Windows, Linux, macOS (Python 3.10+)
+| 특징 | 설명 |
+|------|------|
+| 🎭 **33개 고유 직업** | 각 직업마다 독자적인 기믹 시스템 (스탠스, 검기, 룬, 시간 조작 등) |
+| ⚔️ **ATB + BRV 전투** | 실시간 액션과 전략의 완벽한 조화 |
+| 📜 **195+ 스킬** | BRV 공격, HP 공격, 궁극기, 지원/디버프 스킬 |
+| 🏰 **절차적 던전** | BSP 알고리즘으로 매번 다른 던전 생성 |
+| ⭐ **메타 진행** | 별조각으로 새로운 직업과 패시브 스킬 해금 |
+| 🍳 **요리 & 제작** | Don't Starve 스타일의 52개 레시피 |
+| 🎵 **FF VII OST** | 오리지널 Final Fantasy VII 배경음악과 효과음 |
+| 🌍 **완전 한국어** | 모든 UI, 텍스트, 튜토리얼 한국어 지원 |
 
 ---
 
-## 🚀 빠른 시작
+## 📚 Wiki 목차
 
-### 설치 및 실행
+### 🎮 플레이어 가이드
+
+<table>
+<tr>
+<td width="50%">
+
+#### 기초 가이드
+- **[시작 가이드](Getting-Started.md)** - 게임 설치부터 첫 던전까지
+- **[전투 시스템](../combat-system.md)** - ATB, BRV, 데미지 계산
+- **[직업 완벽 가이드](Character-Classes-Complete-Guide.md)** - 33개 직업 상세 분석
+- **[스킬 데이터베이스](Skills-Database.md)** - 195개 스킬 완전 정복
+- **[요리 시스템](../cooking.md)** - 52개 레시피 가이드
+
+</td>
+<td width="50%">
+
+#### 고급 전략
+- **[고급 전투 전략](Advanced-Combat-Strategies.md)** - 프로의 전투 기술
+- **[보스 공략](Boss-Strategies.md)** - 보스별 패턴과 공략법
+- **[패시브 스킬 가이드](Passive-Skills-Guide.md)** - 최적 패시브 빌드
+- **[장비 시스템](Equipment-System.md)** - 장비 등급, 효과, 세팅
+- **[월드 & 던전](World-and-Dungeons.md)** - 탐험과 던전 공략
+
+</td>
+</tr>
+</table>
+
+### 🔧 시스템 가이드
+
+- **[메타 진행 시스템](Meta-Progression.md)** - 별조각, 직업 해금, 업그레이드
+- **[팁과 요령](Tips-and-Tricks.md)** - 숨겨진 팁과 효율적인 플레이
+- **[FAQ](FAQ.md)** - 자주 묻는 질문과 답변
+
+### 🛠️ 개발자 문서
+
+- **[프로젝트 구조](../architecture.md)** - 시스템 아키텍처
+- **[기여 가이드](../../CONTRIBUTING.md)** - 프로젝트 기여 방법
+- **[개발자 가이드](../../.claude/CLAUDE.md)** - 개발 환경 설정
+
+---
+
+## 🎯 빠른 시작
+
+### 설치 방법
 
 ```bash
-# 저장소 클론
-git clone https://github.com/APTOL-7177/Dawn-of-Stellar.git
-cd Dawn-of-Stellar
+# 1. 저장소 클론
+git clone https://github.com/APTOL-7176/Dos.git
+cd Dos
 
-# 의존성 설치
+# 2. 의존성 설치
 pip install -r requirements.txt
 
-# 게임 실행
+# 3. 게임 실행
 python main.py
-
-# 개발 모드 (모든 직업 해금)
-python main.py --dev
-
-# 디버그 모드
-python main.py --debug --log=DEBUG
 ```
 
-### 시스템 요구사항
+### 첫 게임을 위한 팁
 
-- **Python**: 3.10 이상
-- **RAM**: 최소 512MB
-- **저장공간**: 200MB
-- **OS**: Windows 10/11, Linux, macOS
+1. **초보자 추천 직업**: 전사, 성직자, 궁수
+2. **난이도**: 처음에는 "평온" 난이도 추천
+3. **전투 기본**: BRV 공격으로 축적 → HP 공격으로 데미지
+4. **BREAK 시스템**: 적 BRV를 0으로 만들면 보너스 데미지!
+
+자세한 내용은 **[시작 가이드](Getting-Started.md)**를 참고하세요!
 
 ---
 
-## ⚔️ 핵심 시스템
-
-### 1. ATB (Active Time Battle)
-
-- **게이지**: 0~2000
-- **행동 임계값**: 1000
-- **증가율**: 캐릭터 속도에 비례
-- **실시간 전투**: 적도 동시에 ATB 증가
-
-### 2. BRV (Brave) 시스템
+## ⚔️ 전투 시스템 미리보기
 
 ```
-BRV 공격 → BRV 축적 → HP 공격 → 실제 데미지
+[전투 흐름]
+ATB 게이지 충전 (0 → 1000)
+    ↓
+행동 선택 (BRV 공격 / HP 공격 / 스킬)
+    ↓
+BRV 축적 (적 BRV 깎기 + 내 BRV 쌓기)
+    ↓
+BREAK 발동? (적 BRV = 0)
+    ↓
+HP 공격 (축적된 BRV로 실제 HP 데미지)
+    ↓
+승리 / 패배 판정
 ```
 
+### ATB (Active Time Battle)
+- **게이지**: 0~2000 (행동 임계값 1000)
+- **증가율**: 속도 스탯에 비례
+- **실시간**: 적도 동시에 ATB 증가
+
+### BRV (Brave) 시스템
 - **BRV 공격**: HP 데미지 없이 BRV만 축적
 - **HP 공격**: 축적된 BRV를 소비하여 HP 데미지
-- **BREAK**: 적 BRV를 0으로 만들면 보너스 데미지 + 스턴
+- **BREAK**: 적 BRV를 0으로 만들면 보너스 +50% 데미지
 
-### 3. 직업 시스템
-
-33개 직업, 6가지 아키타입:
-- 물리 딜러 (전사, 검성, 광전사 등)
-- 마법 딜러 (아크메이지, 정령술사 등)
-- 탱커 (기사, 성기사 등)
-- 힐러/서포터 (성직자, 신관, 바드 등)
-- 암살/은신 (암살자, 도적 등)
-- 특수 (해커, 차원술사, 철학자 등)
-
-### 4. 난이도 시스템
-
-| 난이도 | 적 HP | 적 공격력 | 경험치 | 드랍률 |
-|--------|-------|-----------|--------|--------|
-| 평온 | 70% | 60% | 120% | 130% |
-| 보통 | 100% | 100% | 100% | 100% |
-| 도전 | 130% | 130% | 130% | 120% |
-| 악몽 | 160% | 160% | 160% | 150% |
-| 지옥 | 200% | 200% | 200% | 200% |
+→ **[전투 시스템 완벽 가이드](../combat-system.md)** 에서 더 알아보기
 
 ---
 
-## 📚 위키 목록
+## 🎭 직업 시스템
 
-### 게임 가이드
+### 6가지 아키타입
 
-- **[전투 시스템](combat-system.md)** - ATB, BRV, 데미지 계산 완벽 가이드
-- **[직업 가이드](characters/README.md)** - 33개 직업 완전 분석
-- **[스킬 시스템](skills.md)** - 195개 스킬 데이터베이스
-- **[장비 시스템](equipment.md)** - 장비 등급, 효과, 드랍률
-- **[요리 시스템](cooking.md)** - 52개 레시피 완벽 가이드
-- **[필드 시스템](field-systems.md)** - 채집, 탐험, 상호작용
-- **[메타 진행](meta-progression.md)** - 별조각, 직업 해금
+| 아키타입 | 대표 직업 | 특징 |
+|---------|----------|------|
+| 💪 **물리 딜러** | 전사, 검성, 광전사 | 높은 물리 공격력, BREAK 특화 |
+| ✨ **마법 딜러** | 아크메이지, 정령술사 | 속성 마법, 광역 공격 |
+| 🛡️ **탱커** | 기사, 성기사 | 높은 방어력, 파티 보호 |
+| ❤️ **힐러/서포터** | 성직자, 신관, 바드 | 회복, 버프, 파티 지원 |
+| 🗡️ **암살/은신** | 암살자, 도적 | 크리티컬, 은신, 회피 |
+| 🔮 **특수** | 시간술사, 차원술사, 철학자 | 시간 조작, 확률 조작, 특수 기믹 |
 
-### 플레이어 팁
-
-- **[초보자 가이드](guides/beginner.md)** - 처음 시작하는 분들을 위한 가이드
-- **[추천 빌드](guides/builds.md)** - 직업별 추천 패시브 조합
-- **[보스 공략](guides/bosses.md)** - 보스 패턴 및 공략법
-- **[효율적인 파밍](guides/farming.md)** - 레벨링, 골드, 아이템 파밍
-
-### 개발자 문서
-
-- **[개발자 가이드](developer-guide.md)** - 프로젝트 구조 및 개발 가이드
-- **[API 레퍼런스](api-reference.md)** - 코드 API 문서
-- **[아키텍처](architecture.md)** - 시스템 설계 문서
-- **[기여 가이드](CONTRIBUTING.md)** - 프로젝트 기여 방법
-
-### 데이터베이스
-
-- **[직업 데이터](database/characters.md)** - 전체 직업 스탯 및 성장률
-- **[스킬 데이터](database/skills.md)** - 전체 스킬 효과 및 비용
-- **[장비 데이터](database/equipment.md)** - 전체 장비 목록
-- **[적 데이터](database/enemies.md)** - 적 종류 및 스탯
+→ **[직업 완벽 가이드](Character-Classes-Complete-Guide.md)** 에서 33개 직업 상세 정보 확인
 
 ---
 
-## 🎯 게임 플레이 팁
+## 🏆 난이도 시스템
 
-### 초보자를 위한 조언
-
-1. **처음에는 "평온" 난이도로 시작**
-   - 시스템에 익숙해질 때까지 쉬운 난이도 추천
-
-2. **추천 초보 직업**
-   - **전사**: 높은 체력과 방어력, 다양한 스탠스
-   - **성직자**: 힐링으로 생존력 증가
-   - **궁수**: 원거리 안전 딜링
-
-3. **BRV 관리가 핵심**
-   - BRV를 충분히 쌓은 후 HP 공격
-   - BREAK를 노려 보너스 데미지 획득
-
-4. **패시브 스킬 선택**
-   - 초반: HP 증폭, 신속, 자동 재생 추천
-   - 중반: 힘의 축복, 치명타 강화
-   - 후반: 불사조의 가호, 이중 시전
-
-5. **요리 활용**
-   - 전투 전 요리로 버프 획득
-   - 드래곤 스테이크 = 최대 HP +30
-
-### 고급 전략
-
-- **ATB 관리**: 속도 스탯을 올려 더 자주 행동
-- **속성 약점 공략**: 적의 약점 속성 파악
-- **상처 시스템 활용**: HP 데미지의 25%가 상처로 누적
-- **BREAK 연계**: 여러 캐릭터가 동시에 BRV 공격 후 BREAK
+| 난이도 | 적 HP | 적 공격력 | 경험치 | 드랍률 | 추천 대상 |
+|--------|-------|-----------|--------|--------|----------|
+| 평온 | 70% | 60% | 120% | 130% | 초보자 |
+| 보통 | 100% | 100% | 100% | 100% | 일반 플레이어 |
+| 도전 | 130% | 130% | 130% | 120% | 숙련자 |
+| 악몽 | 160% | 160% | 160% | 150% | 전문가 |
+| 지옥 | 200% | 200% | 200% | 200% | 하드코어 |
 
 ---
 
-## 👥 개발팀
+## 🍳 요리 시스템
 
-### 프로젝트 정보
+52개의 레시피로 전투를 준비하세요!
 
-- **프로젝트명**: Dawn of Stellar (별빛의 여명)
-- **버전**: 5.0.0
-- **개발 언어**: Python 3.10+
-- **게임 엔진**: TCOD (libtcod)
-- **저장소**: https://github.com/APTOL-7177/Dawn-of-Stellar
+### 요리 카테고리
+- 🇰🇷 **한식** (11개): 김치찌개, 비빔밥, 삼계탕, 불고기...
+- 🇯🇵 **일식** (9개): 초밥, 라멘, 튀김, 사시미...
+- 🍝 **양식** (9개): 스테이크, 파스타, 피자...
+- 🥘 **중식** (7개): 마파두부, 탕수육, 짜장면...
+- 🍰 **디저트** (7개): 사과 파이, 치즈케이크...
+- ☕ **음료** (4개): 허브차, 마나 커피...
+- ⭐ **특수** (5개): 드래곤 바비큐, 불로장생 복숭아...
 
-### 라이선스
+→ **[요리 시스템 완벽 가이드](../cooking.md)** 에서 더 알아보기
 
-MIT License
+---
 
-### 기여
+## 📊 게임 통계
+
+<table>
+<tr>
+<td align="center"><b>33</b><br>직업</td>
+<td align="center"><b>195+</b><br>스킬</td>
+<td align="center"><b>52</b><br>레시피</td>
+<td align="center"><b>50+</b><br>패시브</td>
+</tr>
+<tr>
+<td align="center"><b>무한</b><br>던전 층수</td>
+<td align="center"><b>5</b><br>난이도</td>
+<td align="center"><b>100+</b><br>장비</td>
+<td align="center"><b>30+</b><br>적 종류</td>
+</tr>
+</table>
+
+---
+
+## 🎵 사운드트랙
+
+Final Fantasy VII 오리지널 사운드트랙 사용:
+- **전투 BGM**: "Those Who Fight", "Still More Fighting"
+- **보스 BGM**: "One-Winged Angel", "Birth of a God"
+- **던전 BGM**: "Shinra Company", "Mako Reactor"
+- **효과음**: FF VII 오리지널 효과음
+
+---
+
+## 🔗 유용한 링크
+
+### 공식 링크
+- 🌐 **[GitHub 저장소](https://github.com/APTOL-7176/Dos)**
+- 🐛 **[버그 리포트](https://github.com/APTOL-7176/Dos/issues)**
+- 📝 **[개발 로드맵](https://github.com/APTOL-7176/Dos/projects)**
+- 💬 **[토론 포럼](https://github.com/APTOL-7176/Dos/discussions)**
+
+### 커뮤니티
+- 💡 **팁 공유** - [Tips-and-Tricks.md](Tips-and-Tricks.md)
+- 🤔 **질문** - [FAQ.md](FAQ.md)
+- 🏆 **고급 전략** - [Advanced-Combat-Strategies.md](Advanced-Combat-Strategies.md)
+
+---
+
+## 🎮 시스템 요구사항
+
+| 최소 사양 | 권장 사양 |
+|-----------|-----------|
+| **OS**: Windows 10, Linux, macOS | **OS**: Windows 11, Linux, macOS |
+| **Python**: 3.10+ | **Python**: 3.11+ |
+| **RAM**: 512MB | **RAM**: 1GB |
+| **저장공간**: 200MB | **저장공간**: 500MB |
+| **해상도**: 800×600 | **해상도**: 1920×1080 |
+
+---
+
+## 📜 라이선스
+
+MIT License - 자유롭게 사용, 수정, 배포 가능합니다.
+
+---
+
+## 🙏 기여자
+
+이 프로젝트에 기여해주신 모든 분들께 감사드립니다!
 
 버그 리포트, 기능 제안, 코드 기여 모두 환영합니다!
-- GitHub Issues: https://github.com/APTOL-7177/Dawn-of-Stellar/issues
-- Pull Requests: https://github.com/APTOL-7177/Dawn-of-Stellar/pulls
+- **이슈 제출**: [GitHub Issues](https://github.com/APTOL-7176/Dos/issues)
+- **기여 가이드**: [CONTRIBUTING.md](../../CONTRIBUTING.md)
 
 ---
 
-## 🔗 관련 링크
+## 🌟 최신 업데이트
 
-- [GitHub 저장소](https://github.com/APTOL-7177/Dawn-of-Stellar)
-- [버그 리포트](https://github.com/APTOL-7177/Dawn-of-Stellar/issues)
-- [개발 로드맵](https://github.com/APTOL-7177/Dawn-of-Stellar/projects)
+### 버전 5.0.0 (2025-11-15)
+- ✅ 33개 직업 시스템 완성
+- ✅ 195개 스킬 구현
+- ✅ 52개 요리 레시피 추가
+- ✅ 메타 진행 시스템 구현
+- ✅ Final Fantasy VII OST 통합
+- ✅ 패시브 스킬 시스템 완성
 
 ---
 
-**즐거운 모험 되세요! May the stars guide you! ⭐**
+<div align="center">
+
+## 🌠 별빛의 여명에 오신 것을 환영합니다!
+
+**May the stars guide you on your journey! ⭐**
+
+[시작하기](Getting-Started.md) | [전투 가이드](../combat-system.md) | [직업 가이드](Character-Classes-Complete-Guide.md)
+
+---
+
+*이 Wiki는 지속적으로 업데이트됩니다. 마지막 업데이트: 2025-11-16*
+
+</div>
